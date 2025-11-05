@@ -1,0 +1,59 @@
+/* Styles de base pour le corps et la mise en page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Styles du header */
+header {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+
+/* Styles pour la galerie */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes sur les petits écrans */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Styles des images et des figures */
+figure {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: border 0.3s ease;
+}
+
+/* Effet au survol de l'image */
+figure:hover {
+    border-color: #ff9800;
+}
+
+/* Focus visuel sur l'élément */
+figure:focus {
+    outline: none;
+    border: 3px solid #ff9800;
+}
+
+/* Style des légendes */
+figcaption {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+/* Responsivité pour les petits écrans */
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: 1fr; /* 1 colonne sur les petits écrans */
+    }
+}
